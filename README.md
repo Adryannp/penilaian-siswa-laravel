@@ -148,6 +148,10 @@ GitHub tidak bisa menjalankan Laravel, jadi gunakan hosting PHP + MySQL (shared 
 5. Jika symlink `storage` tidak didukung hosting, foto dan lampiran tidak tampil. Tanyakan ke penyedia hosting atau salin isi `storage/app/public` ke `public/storage`.
 6. Pastikan folder `storage/` dan `bootstrap/cache/` dapat ditulis.
 
+## INFO GRAFIS PROJECT
+![Infografis SIPENAS](./INFOGRAFIS%20PROJECT.png)
+   
+
 ## Tes
 
 ```bash
